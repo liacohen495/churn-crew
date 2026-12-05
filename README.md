@@ -1,5 +1,6 @@
 # Customer Churn Crew — Industry-Simulated AI Product Workflow
 **Live app:** https://churn-crew-lia.streamlit.app/
+
 A **CrewAI Flow** that coordinates two multi-agent teams to turn raw telecom customer data
 into a churn-risk list a retention manager can act on.
 
